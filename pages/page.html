@@ -224,7 +224,7 @@
 
         
         <style>
-            
+            .js-buy-button-container{position:relative}.js-buy-button-container input.js-addtocart{color:transparent!important}.js-buy-button-container::after{content:"Comprar Ahora";position:absolute;top:0;left:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#fff;pointer-events:none}.js-buy-button-container{position:relative!important}.js-buy-button-container::after{top:0!important;bottom:auto!important;height:44px!important;display:flex!important;align-items:center!important;justify-content:center!important}
         </style>
 
         
@@ -244,7 +244,7 @@
 
 
 
-    <script type="text/javascript" async charset="utf-8" src="../scripts/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-i/pzQd9yXaF4YJKjgwZnirzbnHFJVcV7xWx5ZG/4PsUh39iq1QuGX0/kQYjMub19"></script><script type="text/javascript" id="nube-sdk-script">
+    <script type="text/javascript" async charset="utf-8" src="../scripts/recaptcha__es_419.js" crossorigin="anonymous" integrity="sha384-7mgPU0G8c+FOoWt7SkamgOTPVEVJoQ/66Cs4/2UREqwdwa3xkcg1R+lfCDJoWhDE"></script><script type="text/javascript" id="nube-sdk-script">
     (function() {
         'use strict';
 
@@ -286,17 +286,36 @@
 }
 ,
 cart: {
-    id: null,
+    id: 2143252084,
     items: [
-            ],
+                        {
+            id: 3761145564,
+            name: "Deswik\u0020Suite",
+            free_shipping: false,
+            variant_id: 1595860673,
+            product_id: 367135970,
+            categories: [],
+            properties: {
+                            },
+            quantity: 1,
+            thumbnail: "https:\/\/dcdn\u002Dus.mitiendanube.com\/stores\/008\/204\/981\/products\/deswik\u002Dsuite\u002D97b1ad52e006d8ce8417892867469683\u002D100\u002D0.webp",
+            price: 150,
+            compare_at_price: 150,
+            sku: null,
+            url: "https\u003A\/\/digistore36.mitiendanube.com\/productos\/deswik\u002Dsuite\u002Drkrp6\/\u003Fvariant\u003D1595860673",
+            variant_values: "",
+            is_kit: false,
+            is_subscription: false,
+            sub_items: [],
+        }            ],
     prices: {
         discount_coupon: 0,
         discount_gateway: 0, // only known once a payment method is selected at checkout
         discount_promotion: 0,
         shipping: 0,
-        subtotal: 0,
+        subtotal: 150,
         subtotal_without_taxes: 0,
-        total: 0
+        total: 150
     },
     validation: {
         status: "pending"
@@ -492,9 +511,9 @@ customer: {}                },
         has_kits_v2: false,
         nube_sdk_product_state: "full",
     };
-        LS.cart = {"id":null,"hash":null,"subtotal":0,"has_non_shippable_products":false,"has_shippable_products":false,"items":[],"grouped_items":[],"analytics_items":[]};
+        LS.cart = {"id":2143252084,"hash":"781431a4111e299a8d9419793841286a17c20f26","subtotal":15000,"has_non_shippable_products":true,"has_shippable_products":false,"items":[{"id":1595860673,"item_id":3761145564,"variant_id":1595860673,"product_id":367135970,"name":"Deswik Suite","short_variant_name":"","analytics_name":"Deswik Suite","analytics_variant":"","unit_price":15000,"quantity":1,"requires_shipping":false,"sku":null,"google_item_id":"1595860673","google_item_categories":[],"gads_category":"","url":"https:\/\/digistore36.mitiendanube.com\/productos\/deswik-suite-rkrp6\/?variant=1595860673","is_kit":false,"is_subscription_item":false,"brand":"","is_part_of_kit":false,"catalog_kit_id":null,"order_kit_id":null,"combination_id":null,"kit_variant_id":null,"kit_name":null,"kit_unit_price":null,"selections":null}],"grouped_items":[{"id":1595860673,"item_id":3761145564,"variant_id":1595860673,"product_id":367135970,"name":"Deswik Suite","short_variant_name":"","analytics_name":"Deswik Suite","analytics_variant":"","unit_price":15000,"quantity":1,"requires_shipping":false,"sku":null,"google_item_id":"1595860673","google_item_categories":[],"gads_category":"","url":"https:\/\/digistore36.mitiendanube.com\/productos\/deswik-suite-rkrp6\/?variant=1595860673","is_kit":false,"is_subscription_item":false,"brand":"","is_part_of_kit":false,"catalog_kit_id":null,"order_kit_id":null,"combination_id":null,"kit_variant_id":null,"kit_name":null,"kit_unit_price":null,"selections":null,"kit_components":[]}],"analytics_items":[{"id":1595860673,"item_id":3761145564,"variant_id":1595860673,"combination_id":null,"product_id":367135970,"name":"Deswik Suite","short_variant_name":"","analytics_name":"Deswik Suite","analytics_variant":"","unit_price":15000,"quantity":1,"google_item_id":"1595860673","google_item_categories":[],"gads_category":"","brand":"","meta_content_id":"1595860673","tiktok_content_id":"1595860673"}]};
     LS.hasCartMinimumValue = false;
-    LS.abStorefrontCartExperiments = null;
+    LS.abStorefrontCartExperiments = [];
     LS.lang = "es_MX";
     LS.langCode = "es";
     LS.currency = {
@@ -514,7 +533,7 @@ customer: {}                },
         name: "Morelia",
         custom: false,
             };
-    LS.metricsWorkerScriptUrl = "https://dcdn-us.mitiendanube.com/assets/stores/js/metrics-worker-c984926f96a2e4787f155a9755d6944a30.js?v=69014186"
+    LS.metricsWorkerScriptUrl = "https://dcdn-us.mitiendanube.com/assets/stores/js/metrics-worker-c984926f96a2e4787f155a9755d6944a30.js?v=83358351"
 
     LS.socialScripts = [];
     LS.DOMReady = function(fn) {
@@ -541,7 +560,7 @@ customer: {}                },
             return;
         }
 
-                window.cartService.setCurrentLoadTime(1796395374);
+                window.cartService.setCurrentLoadTime(1796502456);
     });
 
     window.pageData = {
@@ -549,7 +568,7 @@ customer: {}                },
         name: "Inicio"
     }
 
-    window.initialCart = {"id":null,"subtotal":0,"total":0,"discounts":0,"promotions":[],"shipping_zipcode":null};
+    window.initialCart = {"id":2143252084,"subtotal":150,"total":150,"discounts":0,"promotions":[],"shipping_zipcode":null};
 
     window.metricServiceDispatchQueue = [];
     window.metricService = { dispatch: (event) => window.metricServiceDispatchQueue.push(event) };
@@ -677,7 +696,7 @@ customer: {}                },
 
 
 
-                        <div id="nubesdk-root"><script type="application/json" id="nube-sdk-state">{"location":{"page":{"type":"home","data":{"sections":[]}},"queries":{}},"cart":{"id":null,"items":[],"prices":{"discount_coupon":0,"discount_gateway":0,"discount_promotion":0,"shipping":0,"subtotal":0,"subtotal_without_taxes":0,"total":0},"validation":{"status":"pending"},"coupon":{"code":"","type":"","value":""}},"store":{"id":8204981,"name":"digistore","currency":"MXN","currency_details":{"code":"MXN","cents_separator":".","thousands_separator":",","display_long":"$ MXN","display_short":"$"},"domain":"digistore36.mitiendanube.com","language":"es","country":"MX","theme":"morelia","quick_cart":true,"state_level":"full"},"customer":{}}</script><script type="application/json" id="nube-sdk-apps">{"3630":{"id":"3630","script":"https://apps-scripts.tiendanube.com/lily-reviews/script-lily-reviews-sdk/32.js?versionId=e_pvLIhJofSa3LaitSkaMsLShhhqbH1F\u0026store=8204981","appId":"3630","scriptId":"5760"},"3905":{"id":"3905","script":"https://apps-scripts.tiendanube.com/flowy-whatspro/store-script-sdk/3.js?versionId=rLTGU0z32JxaAHBED96EJXogTBI.AeOU\u0026store=8204981","appId":"3905","scriptId":"7089"}}</script><script data-testid="nube-sdk-bootstrap">((global, url, title, referrer, name, scope) => {
+                        <div id="nubesdk-root"><script type="application/json" id="nube-sdk-state">{"location":{"page":{"type":"home","data":{"sections":[]}},"queries":{}},"cart":{"id":2143252084,"items":[{"id":3761145564,"name":"Deswik Suite","free_shipping":false,"variant_id":1595860673,"product_id":367135970,"categories":[],"properties":{},"quantity":1,"thumbnail":"https://dcdn-us.mitiendanube.com/stores/008/204/981/products/deswik-suite-97b1ad52e006d8ce8417892867469683-100-0.webp","price":150,"compare_at_price":150,"sku":null,"url":"https://digistore36.mitiendanube.com/productos/deswik-suite-rkrp6/?variant=1595860673","variant_values":"","is_kit":false,"is_subscription":false,"sub_items":[]}],"prices":{"discount_coupon":0,"discount_gateway":0,"discount_promotion":0,"shipping":0,"subtotal":150,"subtotal_without_taxes":0,"total":150},"validation":{"status":"pending"},"coupon":{"code":"","type":"","value":""}},"store":{"id":8204981,"name":"digistore","currency":"MXN","currency_details":{"code":"MXN","cents_separator":".","thousands_separator":",","display_long":"$ MXN","display_short":"$"},"domain":"digistore36.mitiendanube.com","language":"es","country":"MX","theme":"morelia","quick_cart":true,"state_level":"full"},"customer":{}}</script><script type="application/json" id="nube-sdk-apps">{"3630":{"id":"3630","script":"https://apps-scripts.tiendanube.com/lily-reviews/script-lily-reviews-sdk/32.js?versionId=e_pvLIhJofSa3LaitSkaMsLShhhqbH1F\u0026store=8204981","appId":"3630","scriptId":"5760"},"3905":{"id":"3905","script":"https://apps-scripts.tiendanube.com/flowy-whatspro/store-script-sdk/3.js?versionId=rLTGU0z32JxaAHBED96EJXogTBI.AeOU\u0026store=8204981","appId":"3905","scriptId":"7089"}}</script><script data-testid="nube-sdk-bootstrap">((global, url, title, referrer, name, scope) => {
   const state = JSON.parse(document.getElementById('nube-sdk-state').textContent);
   const apps = JSON.parse(document.getElementById('nube-sdk-apps').textContent);
   const methods = ["on", "off", "send"];
@@ -963,7 +982,7 @@ customer: {}                },
 		<div id="ajax-cart" class="cart-summary" data-component="cart-button">
 			<a href="#" data-toggle="#modal-cart" data-modal-url="modal-fullscreen-cart" class="js-modal-open js-fullscreen-modal-open btn btn-utility position-relative pr-0">
 				<svg class="icon-inline utilities-icon cart-icon"><use xlink:href="#bag" /></svg>
-				<span class="js-cart-widget-amount badge">0</span>
+				<span class="js-cart-widget-amount badge">1</span>
 			</a>	
 		</div>
 	</span>
@@ -1043,7 +1062,7 @@ customer: {}                },
 
 
 
-    <div class="js-notification js-notification-cookie-banner notification notification-fixed-bottom notification-primary text-left">
+    <div class="js-notification js-notification-cookie-banner notification notification-fixed-bottom notification-primary text-left" style="display: none;">
         <div class="container-fluid">
             <div class="row justify-content-center align-items-center">
                 <div class="col-12 col-md-auto mb-1 mb-md-0 pr-md-0 text-center">
@@ -1159,7 +1178,7 @@ customer: {}                },
 	
 	
 
-<div id="modal-cart" class="js-modal js-fullscreen-modal modal modal-cart modal-right modal-right-md transition-slide modal-docked-md transition-soft" style="display: none;" data-component="cart" data-cart-open-type="show_notification" data-modal-url="modal-fullscreen-cart">
+<div id="modal-cart" class="js-modal js-fullscreen-modal modal modal-cart modal-right modal-right-md transition-slide modal-docked-md transition-soft" style="display: none;" data-component="cart" data-cart-open-type="show_cart" data-modal-url="modal-fullscreen-cart">
         <form action="/comprar/" method="post" class="js-ajax-cart-panel h-100" data-store="cart-form">
                         <div class="js-modal-close js-fullscreen-modal-close modal-header">
                                             <div class="row no-gutters align-items-center">
@@ -1177,20 +1196,119 @@ customer: {}                },
 
 
 
-                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="before_line_items" style="display:none;" data-nubesdk-mounted="true"></div>
+                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="before_line_items" data-nubesdk-mounted="true"></div>
             
 
 <div class="js-ajax-cart-list">
+                      
+
+
+
+                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="before_line_item" data-nubesdk-slot-pick="3761145564" data-nubesdk-mounted="true"></div>
+            
+
+
+<div class="js-cart-item js-cart-item-non-shippable cart-item row no-gutters mb-3" data-item-id="3761145564" data-gift="false" data-store="cart-item-367135970" data-component="cart.line-item">
+      
+    <div class="col-auto">
+    <a href="../pages/deswik-suite-rkrp6.html" class="d-block cart-item-image-col">
+      <img src="../images/deswik-suite-97b1ad52e006d8ce8417892867469683-320-0.webp" class="img-fluid cart-item-image">
+    </a>
+  </div>
+  <div class="col pl-3 align-items-center my-2">
+    <div class="row align-items-center">
+      
+      <div class="col">
+
+        
+        <div class="font-small mb-1" data-component="line-item.name">
+          <a href="../pages/deswik-suite-rkrp6.html" data-component="name.short-name">
+            Deswik Suite
+            <small data-component="name.short-variant-name"></small>
+          </a>
+
+          
+          
+          
+
+
+
+
+
+
+
+    <div class="mt-1 mb-2" data-store="cart-item-labels">
+    
+    <div class="js-cart-item-promotion-label text-accent font-smallest font-md-small mb-1" data-component="line-item.promotion-label" data-store="cart-item-promotion-label" style="display: none !important;">
+        
+    </div>
+
+    
         </div>
 
 
+                  </div>
+
+        
+        <div class="js-cart-item-subtotal-compare-price-container" data-line-item-id="3761145564" style="display: none">
+                    <span class="js-cart-item-subtotal-compare-price price-compare font-smallest opacity-50 ml-0" data-line-item-id="3761145564" data-component="subtotal_compare_price.value" data-component-value="$0.00">$0.00</span>
+            
+        </div>
+                  <span class="js-cart-item-subtotal" data-line-item-id="3761145564" data-component="subtotal.value" data-component-value="$150.00'">$150.00</span>
+					
+
+              </div>
+
+      <div class="col-auto text-right">
+
+        
+                      <button type="button" class="btn btn-link font-small mb-2 pr-0" onclick="LS.removeItem(3761145564, true)" data-component="line-item.remove">
+              Borrar
+            </button>
+          
+          
+                    
+          <div class="cart-item-quantity" data-component="line-item.subtotal">
+                                    
+<div class="form-group form-quantity cart-item-quantity small p-0">
+                        <div class="form-row m-0 align-items-center">
+                  <span class="js-cart-quantity-btn form-quantity-icon icon-35px font-small" onclick="LS.minusQuantity(3761145564, true)" data-component="quantity.minus">
+                    <svg class="icon-inline"><use xlink:href="#minus" /></svg>
+                  </span>
+                        <div class="form-control-container js-cart-quantity-container col px-0">
+                <input type="number" class="form-control js-cart-quantity-input text-center py-1 form-control-inline" autocorrect="off" autocapitalize="off" pattern="\d*" name="quantity[3761145564]" value="1" data-item-id="3761145564" data-component="quantity.value">
+                                </div>
+                          
+                              
+                  <span class="js-cart-input-spinner cart-item-spinner" style="display: none;">
+                    <svg class="icon-inline icon-spin icon-w-2em svg-icon-text"><use xlink:href="#spinner-third" /></svg>
+                  </span>
+
+                  <span class="js-cart-quantity-btn form-quantity-icon icon-35px font-small" onclick="LS.plusQuantity(3761145564, true)" data-component="quantity.plus">
+                    <svg class="icon-inline"><use xlink:href="#plus" /></svg>
+                  </span>
+                </div>
+                            </div>
+
+
+          </div>
+
+          
+              </div>
+    </div>
+  </div>
+
+  </div>
+          </div>
 
 
 
-                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="after_line_items" style="display:none;" data-nubesdk-mounted="true"></div>
+
+
+                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="after_line_items" data-nubesdk-mounted="true"></div>
             
 
-<div class="js-empty-ajax-cart">
+<div class="js-empty-ajax-cart" style="display:none;">
  	    <div class="alert alert-info text-center mt-0" data-component="cart.empty-message">El carrito de compras está vacío. </div>
 </div>
 <div id="error-ajax-stock" style="display: none;">
@@ -1217,7 +1335,7 @@ customer: {}                },
 
 
 
-                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="before_cart_shipping_options" style="display:none;" data-nubesdk-mounted="true"></div>
+                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="before_cart_shipping_options" data-nubesdk-mounted="true"></div>
             
 
 
@@ -1225,15 +1343,15 @@ customer: {}                },
 
 
 
-                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="after_cart_shipping_options" style="display:none;" data-nubesdk-mounted="true"></div>
+                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="after_cart_shipping_options" data-nubesdk-mounted="true"></div>
             
   
     
-        <div class="js-subtotal-price subtotal-price hidden" data-priceraw="0" style="display: none;"></div>
+        <div class="js-subtotal-price subtotal-price hidden" data-priceraw="15000" style="display: none;"></div>
 
 <div id="store-curr" class="hidden" style="display: none;">MXN</div>
 
-<div class="js-visible-on-cart-filled cart-totals-container" style="display:none;">
+<div class="js-visible-on-cart-filled cart-totals-container">
 
     <div class="cart-subtotals-container">
         
@@ -1242,7 +1360,7 @@ customer: {}                },
             <span class="cart-subtotal-label col-7">
                 Subtotal:
             </span>
-            <span class="js-ajax-cart-total js-cart-subtotal cart-subtotal-price col text-right" data-priceraw="0" data-component="cart.subtotal" data-component-value="0">$0.00</span>
+            <span class="js-ajax-cart-total js-cart-subtotal cart-subtotal-price col text-right" data-priceraw="15000" data-component="cart.subtotal" data-component-value="15000">$150.00</span>
         </div>
 
         
@@ -1290,7 +1408,7 @@ customer: {}                },
 
 
 
-                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="after_cart_summary" style="display:none;" data-nubesdk-mounted="true"></div>
+                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="after_cart_summary" data-nubesdk-mounted="true"></div>
             
 
     
@@ -1300,11 +1418,11 @@ customer: {}                },
         
         <div class="cart-total h2 row font-huge mb-2">
             <span class="cart-total-label col-auto">Total:</span>
-            <span class="js-cart-total cart-total-price col text-right" data-component="cart.total" data-component-value="0">$0.00</span>
+            <span class="js-cart-total cart-total-price col text-right" data-component="cart.total" data-component-value="15000">$150.00</span>
         </div>
 
                 <div class="total-price hidden" style="display: none;">
-            Total: $0.00
+            Total: $150.00
         </div>
 
             
@@ -1316,10 +1434,10 @@ customer: {}                },
 
 
             
-                            																			<div style="display: none;" data-interest="0" data-cart-installment="1" class="js-installments-cart-total cart-installments font-small text-right">    
+                            																			<div data-interest="0.4503" data-cart-installment="24" class="js-installments-cart-total cart-installments font-small text-right">    
 			O hasta
 			
-			<span class="js-cart-installments-amount cart-installments-amount">1</span>
+			<span class="js-cart-installments-amount cart-installments-amount">24</span>
 
 			
 			<span>
@@ -1329,7 +1447,7 @@ customer: {}                },
 							</span>
 
 			
-			<span class="js-cart-installments cart-installments-money">$0.00</span>
+			<span class="js-cart-installments cart-installments-money">$9.06</span>
 			
 					</div>
 	
@@ -1342,10 +1460,10 @@ customer: {}                },
 
 
 
-                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="before_go_to_checkout" style="display:none;" data-nubesdk-mounted="true"></div>
+                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="before_go_to_checkout" data-nubesdk-mounted="true"></div>
             
 
-    <div class="js-visible-on-cart-filled" style="display:none;">
+    <div class="js-visible-on-cart-filled">
 
       
             
@@ -1378,7 +1496,7 @@ customer: {}                },
 
 
 
-                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="after_go_to_checkout" style="display:none;" data-nubesdk-mounted="true"></div>
+                                                            <div class="js-visible-on-cart-filled js-nubesdk-slot" data-nubesdk-slot="after_go_to_checkout" data-nubesdk-mounted="true"></div>
             
     
 </div>
@@ -1439,7 +1557,7 @@ customer: {}                },
 					<span class="col-auto text-left">
 						<strong>Total</strong> 
 						(<span class="js-cart-widget-amount">
-							0 
+							1 
 						</span>
 						<span class="js-cart-counts-plural" style="display: none;">
 							productos):
@@ -1448,7 +1566,7 @@ customer: {}                },
 							producto):
 						</span>
 					</span>
-					<strong class="js-cart-total col text-right">$0.00</strong>
+					<strong class="js-cart-total col text-right">$150.00</strong>
 				</div>
 			</div>
 			<a href="#" data-toggle="#modal-cart" data-modal-url="modal-fullscreen-cart" class="js-modal-close js-modal-open js-fullscreen-modal-open btn btn-primary btn-big d-block">Ver carrito</a>
@@ -1581,7 +1699,7 @@ customer: {}                },
 
 
 
-                                                            <div class="js-nubesdk-slot" data-nubesdk-slot="after_section_banner_promotional" data-nubesdk-mounted="true"></div>
+                                                            <div class="js-nubesdk-slot" data-nubesdk-slot="after_section_banner_promotional" data-nubesdk-mounted="true"><div data-slot="after_section_banner_promotional" id="nube-sdk-slot-after_section_banner_promotional"><div id="box-3630-ikhk4o" class="nube-box" style="flex-direction: column; width: 100%;"><iframe title="iframe-iframe-3630-v9ox9s" id="iframe-3630-v9ox9s" height="0px" width="100%" src="https://avalie.meuarquivodigital.com/home/reviews/8204981/nuvemshop" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox" data-nube-iframe-id="iframe-3630-v9ox9s" style="border: 0px;"></iframe></div></div></div>
             
 
                     
@@ -1677,15 +1795,15 @@ customer: {}                },
                     
                                         
                     
-        
+                                        
                     
-        
+                                        
                     
-        
+                                        
                     
-        
+                                        
                     
-        
+                                        
     
         </div>
 
@@ -1724,7 +1842,7 @@ customer: {}                },
                       '&url=' + encodeURIComponent(url) +
                       '&cf_status=' + encodeURIComponent(tnCfCacheStatus()) +
                       '&handle=' + encodeURIComponent((window.pageData && window.pageData.id) || '')
-                                                                                                    + '&social_event_id_suffix=a9d280bc-d0bf-4dd1-89a6-71f6a1618835'
+                                                                                                    + '&social_event_id_suffix=88b8a7ba-9e8e-4138-af37-b53d466039c5'
                                                                                     ;
             new Image().src = tracking_url;
 	  }, 500);
@@ -1745,7 +1863,60 @@ customer: {}                },
 
 
         
+            
+
+<div id="quickshop-modal" class="js-modal js-fullscreen-modal modal modal-quickshop bottom modal-overflow-none modal-bottom modal--md transition-slide modal-centered-md modal-centered-medium transition-soft" style="display: none;" data-modal-url="">
+                        <div class="js-modal-close js-fullscreen-modal-close modal-header modal-sticky-close modal-header-no-title d-md-none">
+                                            <div class="row no-gutters align-items-center">
+                            <div class="col d-none d-md-block pr-3 pl-5">
+                                                            </div>
+                            <div class="col-auto">
+                                <a class="js-modal-close modal-close pr-md-0">
+                                    <svg class="icon-inline svg-icon-text"><use xlink:href="#times" /></svg>
+                                </a>
+                            </div>
+                        </div>
+                                    </div>
+                <div class="modal-body modal-scrollable pt-4 px-0 px-md-4">
+                                <div class="js-item-product modal-scrollable modal-scrollable-area" data-product-id="">
+                <div class="js-product-container js-quickshop-container js-quickshop-modal js-quickshop-modal-shell" data-variants="" data-quickshop-id="">
+                    <div class="row no-gutters">
+                        <div class="col-md-6 mb-1 px-4 px-md-0">
+                            <div class="quickshop-image-container">
+                                <div class="js-quickshop-image-padding">
+                                    <img srcset="" class="js-item-image js-quickshop-img quickshop-image img-absolute-centered">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="js-item-variants col-md-6 pt-3 px-4 pb-4 mt-md-1 pt-md-2 pr-md-3">
+                            <div class="row no-gutters align-items-center mt-md-0 mr-md-1 mb-2">
+                                <div class="col">
+                                    <div class="js-item-name h4 h2-md text-center text-md-left" data-store="product-item-name-"></div>
+                                </div>
+                                <div class="col-auto d-none d-md-block">
+                                    <a class="js-modal-close modal-close pr-0">
+                                        <svg class="icon-inline svg-icon-text"><use xlink:href="#times" /></svg>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="mb-4 mr-md-1 text-center text-md-left" data-store="product-item-price-">
+                                <span class="js-price-display"></span>
+                                <span class="js-compare-price-display price-compare"></span>
+                                
+
+
+                            </div>
+                                                        
+                            <div id="quickshop-form" class="mr-md-1"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                        </div>
         
+    </div>
+<div class="js-modal-overlay modal-overlay" data-modal-id="#quickshop-modal" style="display: none;"></div>
+
         
         
         
@@ -1761,7 +1932,7 @@ customer: {}                },
                                                                     <div class="js-nubesdk-slot" data-nubesdk-slot="before_footer" data-nubesdk-mounted="true"><div data-slot="before_footer" id="nube-sdk-slot-before_footer"><div id="box-3630-3hn1f" class="nube-box"></div></div></div>
             
 
-<footer class="js-footer js-hide-footer-while-scrolling display-when-content-ready overflow-none footer-colors" data-store="footer" style="padding-bottom: 55px;">
+<footer class="js-footer js-hide-footer-while-scrolling display-when-content-ready overflow-none footer-colors" data-store="footer">
 	<div class="container text-center">
 				
 		
@@ -1969,6 +2140,27 @@ DOMContentLoaded.addEventOrExecute(() => {
     
     
     
+        restoreQuickshopForm = function(){
+
+            
+            
+            jQueryNuvem("#quickshop-modal .js-item-product").removeClass("js-swiper-slide-visible js-item-slide");
+            jQueryNuvem("#quickshop-modal .js-quickshop-container").attr( { 'data-variants' : '' , 'data-quickshop-id': '' } );
+            jQueryNuvem("#quickshop-modal .js-item-product").attr('data-product-id', '');
+
+                        
+            setTimeout(function(){
+                var $quickshop_form = jQueryNuvem("#quickshop-form").find('.js-product-form');
+                var $item_form_container = jQueryNuvem(".js-quickshop-opened").find(".js-item-variants");
+                
+                $quickshop_form.detach().appendTo($item_form_container);
+                jQueryNuvem(".js-quickshop-opened").removeClass("js-quickshop-opened");
+                jQueryNuvem("#quickshop-modal .js-quickshop-img").attr('srcset', '');
+            },350);
+
+        };
+
+    
     
     resetSearchBox = function(){
 
@@ -2040,6 +2232,7 @@ DOMContentLoaded.addEventOrExecute(() => {
                             
                     resetSearchBox();
 
+                                            restoreQuickshopForm();
                     
                 }
             }
@@ -2107,6 +2300,7 @@ DOMContentLoaded.addEventOrExecute(() => {
         
         resetSearchBox();
 
+                    restoreQuickshopForm();
         
     });
 
@@ -2126,6 +2320,7 @@ DOMContentLoaded.addEventOrExecute(() => {
                 
         resetSearchBox();
 
+                    restoreQuickshopForm();
         
     });
 
@@ -2681,6 +2876,28 @@ DOMContentLoaded.addEventOrExecute(() => {
 
     
     
+        
+        jQueryNuvem(document).on("click", ".js-quickshop-modal-open", function (e) {
+            e.preventDefault();
+            var $this = jQueryNuvem(this);
+            if($this.hasClass("js-quickshop-slide")){
+                jQueryNuvem("#quickshop-modal .js-item-product").addClass("js-swiper-slide-visible js-item-slide");
+            }
+
+                                            let container = jQueryNuvem(this).closest('.js-quickshop-container');
+                if (!container.length) return;
+                noStockVariants(container);
+            
+            LS.fillQuickshop($this);
+
+            
+            if (window.innerWidth < 768) {
+                var product_image_dimension = jQueryNuvem(this).closest('.js-item-product').find('.js-item-image-padding').attr("style");
+                jQueryNuvem("#quickshop-modal .js-quickshop-image-padding").attr("style", product_image_dimension);
+            }
+        });
+
+    
             changeVariantButton = function(selector, parentSelector) {
             selector.siblings().removeClass("selected");
             selector.addClass("selected");
@@ -2704,6 +2921,16 @@ DOMContentLoaded.addEventOrExecute(() => {
 
         
     
+    
+        LS.registerOnChangeVariant(function(variant){
+                        const productContainer = jQueryNuvem('.js-item-product[data-product-id="'+variant.product_id+'"]');
+            const current_image = productContainer.find('.js-item-image');
+            current_image.attr('srcset', variant.image_url);
+
+            
+                                            productContainer.find(".js-product-item-private-with-secondary-images").addClass("product-item-secondary-images-disabled");
+                    });
+
     
     
 	
@@ -3662,4 +3889,4 @@ DOMContentLoaded.addEventOrExecute(() => {
             <script type="module" src="../scripts/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;2a3f03576c514bd3b43f2cb8c8b50533&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
 
 
-<script type="text/javascript" src="../scripts/pixel.js"></script><script type="text/javascript" src="../scripts/1.js"></script><div><div class="grecaptcha-badge" data-style="bottomright" style="width: 256px; height: 60px; display: block; transition: right 0.3s; position: fixed; bottom: 14px; right: -186px; box-shadow: gray 0px 0px 5px; border-radius: 2px; overflow: hidden; visibility: hidden;"><div class="grecaptcha-logo"><iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-n3i1mkfq4i6a" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LezGnQcAAAAAD5T1ReYv_OMo1EJbDUfPu7srRhU&co=aHR0cHM6Ly9kaWdpc3RvcmUzNi5taXRpZW5kYW51YmUuY29tOjQ0Mw..&hl=es&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=jgmy45nrriat"></iframe></div><div class="grecaptcha-error"></div><textarea id="g-recaptcha-response-100000" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div></div></body></html>
+<script type="text/javascript" src="../scripts/pixel.js"></script><script type="text/javascript" src="../scripts/1.js"></script><div><div class="grecaptcha-badge" data-style="bottomright" style="width: 256px; height: 60px; display: block; transition: right 0.3s; position: fixed; bottom: 14px; right: -186px; box-shadow: gray 0px 0px 5px; border-radius: 2px; overflow: hidden; visibility: hidden;"><div class="grecaptcha-logo"><iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-bgwfai1femaj" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LezGnQcAAAAAD5T1ReYv_OMo1EJbDUfPu7srRhU&co=aHR0cHM6Ly9kaWdpc3RvcmUzNi5taXRpZW5kYW51YmUuY29tOjQ0Mw..&hl=es-419&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=qvgducvzc2xz"></iframe></div><div class="grecaptcha-error"></div><textarea id="g-recaptcha-response-100000" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;"></iframe></div></body></html>
